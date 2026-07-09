@@ -1,0 +1,14 @@
+{
+  "name": "@youram470-art/muse-image-art",
+  "version": "0.1.0",
+  "exports": "./mod.ts",
+  "license": "MIT",
+  "publish": {
+    "include": [
+      "mod.ts",
+      "README.md",
+      "LICENSE",
+      "jsr.json"
+    ]
+  }
+}
